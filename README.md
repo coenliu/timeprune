@@ -51,7 +51,7 @@ otherwise the prompt is text-only.
 
 ## Citation
 
-If you use this code, please cite our paper:
+If you find this code useful for your research, we would be grateful if you could cite our paper:
 
 ```bibtex
 @inproceedings{timeprune2026,
